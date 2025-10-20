@@ -1,3 +1,4 @@
-# Programming_projects
-Repo of various programs, binaries, articles, etc that assist with CTFs, bounties, and training platforms.
+# README
+
+A repo with various programs, scripts, and resources for penetration testing.
 
